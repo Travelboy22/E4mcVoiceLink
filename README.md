@@ -42,5 +42,11 @@ Two games (Simple Voice Chat 2.6.22, e4mc 6.2.3, Krypton FNP, E4mc Krypton Compa
 - Same world joined at a plain address: voice chat's own UDP socket, 105 of 105 both ways.
 - Dedicated server, both joined at a plain address: UDP port 24454, 105 of 105 both ways, nobody linked.
 
+Full Terraforma Roma pack, two clones of the pack instance, TFC world, real e4mc address:
+- 105 of 105 both ways; 20 s: 1005 of 1005 both ways (longest gap 112 to 126 ms right after the join while the
+  world loaded, 35 to 43 ms once settled); 60 blocks apart: nothing; after a guest restart: 105 of 105 both ways.
+- Guest without this mod: joins normally, voice chat unconnected as before (DialtoneAddress error), nothing in
+  the host's log.
+
 ## License
 MIT. Author: Travelboy22.
