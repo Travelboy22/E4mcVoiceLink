@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="e4mcvoicebridge"
+version="${mod_version}"
+displayName="e4mc Voice Link"
+authors="Travelboy22"
+description='''Simple Voice Chat for players who join a world over an e4mc address. e4mc only carries the game's own connection, so the voice chat's separate sound link cannot reach the host. With this mod on both sides, voice goes through the game connection instead. Normal servers and LAN games keep the voice chat's own link.'''
+
+[[mixins]]
+config="e4mcvoicebridge.mixins.json"
+
+[[dependencies.e4mcvoicebridge]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.200,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.e4mcvoicebridge]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.e4mcvoicebridge]]
+modId="voicechat"
+type="required"
+versionRange="[1.21.1-2.6.0,)"
+ordering="AFTER"
+side="BOTH"

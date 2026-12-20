@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.travelboy.e4mcvoicebridge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "ClientManagerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
